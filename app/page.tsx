@@ -1,25 +1,17 @@
-// import Hero from "@/components/sections/Hero";
-
-// export default function Home() {
-//   return (
-//     <main>
-//       <Hero />
-//     </main>
-//   );
-// }
-
 import Hero from "@/components/sections/Hero";
-import Stats from "@/components/sections/Stats";
+import TrustStats from "@/components/sections/TrustStats";
 import FeaturedProjects from "@/components/sections/FeaturedProjects";
-import ContactCTA from "@/components/sections/ContactCTA";
+import ProcessSteps from "@/components/sections/ProcessSteps";
+import FinalCTA from "@/components/sections/FinalCTA";
 
 export default function Home() {
   return (
-    <main>
+    <main className="bg-white">
       <Hero />
-      <Stats />
+      <TrustStats />
       <FeaturedProjects />
-      <ContactCTA />
+      <ProcessSteps />
+      <FinalCTA />
     </main>
   );
 }

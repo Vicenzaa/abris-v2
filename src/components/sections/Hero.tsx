@@ -1,62 +1,67 @@
-import { ShieldCheck, ArrowRight, MapPin } from "lucide-react";
+import { ShieldCheck, ArrowRight, FileCheck, Users } from "lucide-react";
 
 export default function Hero() {
   return (
-    <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden bg-slate-950">
-      <div className="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-emerald-950/40" />
-      <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]" />
+    <section className="relative bg-slate-950 text-white overflow-hidden min-h-[80vh] flex items-center">
+      {/* Background */}
+      {/* <div className="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-teal-950/30" /> */}
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(45,212,191,0.1),transparent_50%)]" />
+      
+      <div className="relative z-10 max-w-7xl mx-auto px-6 py-24 md:py-32 w-full">
+        <div className="max-w-3xl">
+          {/* Badge */}
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-teal-500/20 border border-teal-400/30 text-teal-300 text-sm font-medium mb-8 backdrop-blur-sm">
+            <ShieldCheck className="w-4 h-4" />
+            <span>100% des titres fonciers vérifiés indépendamment</span>
+          </div>
 
-      <div className="relative z-10 max-w-5xl mx-auto px-6 py-24 text-center space-y-10">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-950/50 border border-emerald-800/50 text-emerald-400 text-sm font-medium backdrop-blur-sm">
-          <ShieldCheck className="w-4 h-4" />
-          <span>Projets 100% vérifiés et sécurisés au Sénégal</span>
-        </div>
+          {/* Titre */}
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.1] mb-6">
+            Ready to Simplify Your{" "}
+            <span className="text-teal-400">Real Estate Journey</span>{" "}
+            in Senegal?
+          </h1>
 
-        <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.1]">
-          Plus qu&apos;un espace, <br className="hidden md:block" />
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-200">
-            un héritage à bâtir.
-          </span>
-        </h1>
+          {/* Sous-titre */}
+          <p className="text-xl md:text-2xl text-slate-300 mb-10 leading-relaxed max-w-2xl">
+            Investissez dans l&apos;immobilier sénégalais en toute sérénité. 
+            Chaque terrain est audité, chaque document est vérifié, 
+            chaque client est accompagné.
+          </p>
 
-        <p className="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
-          Nous vous accompagnons pour devenir le gardien d&apos;un lieu de vie 
-          en toute sérénité. Des terrains aux papiers en règle, développés 
-          en respect avec l&apos;histoire et l&apos;
-          environnement local.
-        </p>
+          {/* CTAs */}
+          <div className="flex flex-col sm:flex-row gap-4">
+            <a 
+              href="/projets" 
+              className="group inline-flex items-center justify-center gap-2 bg-teal-400 hover:bg-teal-300 text-slate-950 px-8 py-4 rounded-xl font-semibold text-lg transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5"
+            >
+              Voir les projets disponibles
+              <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+            </a>
+            
+            <a 
+              href="/methode" 
+              className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white px-8 py-4 rounded-xl font-semibold text-lg transition-colors border border-white/20"
+            >
+              Comprendre notre méthode
+            </a>
+          </div>
 
-        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
-          <a 
-            href="#projets" 
-            className="group inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300 shadow-lg shadow-emerald-900/30 hover:shadow-emerald-800/40 hover:-translate-y-0.5"
-          >
-            Découvrir nos projets
-            <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-          </a>
-          
-          <a 
-            href="#contact" 
-            className="inline-flex items-center gap-2 text-slate-300 hover:text-white px-8 py-4 rounded-xl font-medium transition-colors border border-transparent hover:border-slate-700"
-          >
-            <MapPin className="w-5 h-5" />
-            Comprendre notre méthode
-          </a>
-        </div>
-
-        <div className="pt-12 flex flex-wrap justify-center gap-8 text-sm text-slate-500 font-medium">
-          <span className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            Titres fonciers vérifiés
-          </span>
-          <span className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            Transparence totale
-          </span>
-          <span className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            Accompagnement juridique
-          </span>
+          {/* Preuves */}
+          <div className="mt-16 flex flex-wrap gap-8 text-sm text-slate-400">
+            <div className="flex items-center gap-2">
+              <FileCheck className="w-5 h-5 text-teal-400" />
+              <span>200+ titres vérifiés</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Users className="w-5 h-5 text-teal-400" />
+              <span>150+ familles accompagnées</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <ShieldCheck className="w-5 h-5 text-teal-400" />
+              <span>0 litiges en 3 ans</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>

@@ -1,22 +1,3 @@
-// import type { Config } from "tailwindcss";
-
-// export default {
-//   content: [
-//     "./src/app/**/*.{js,ts,jsx,tsx}",
-//     "./src/components/**/*.{js,ts,jsx,tsx}",
-//   ],
-//   theme: {
-//     extend: {
-//       colors: {
-//         primary: "#0B0F19",
-//         accent: "#C8A96A",
-//       },
-//     },
-//   },
-//   plugins: [],
-// } satisfies Config;
-
-
 import type { Config } from "tailwindcss";
 
 export default {
@@ -27,20 +8,22 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: {
-          50: "#ecfdf5",
-          100: "#d1fae5",
-          200: "#a7f3d0",
-          300: "#6ee7b7",
-          400: "#34d399",
-          500: "#10b981",
-          600: "#059669",
-          700: "#047857",
-          800: "#065f46",
-          900: "#064e3b",
-          950: "#022c22",
+        // Bleu marine profond (primaire) - confiance, autorité
+        navy: {
+          50: "#f0f4f8",
+          100: "#d9e2ec",
+          200: "#bcccdc",
+          300: "#9fb3c8",
+          400: "#829ab1",
+          500: "#627d98",
+          600: "#486581",
+          700: "#334e68",
+          800: "#243b53",
+          900: "#102a43",
+          950: "#0a1e3f",
         },
-        accent: {
+        // Turquoise/Teal (accent) - modernité, espoir, action
+        teal: {
           50: "#f0fdfa",
           100: "#ccfbf1",
           200: "#99f6e4",
@@ -53,14 +36,22 @@ export default {
           900: "#134e4a",
           950: "#042f2e",
         },
+        // Émeraude (succès, vérification)
+        emerald: {
+          50: "#ecfdf5",
+          100: "#d1fae5",
+          500: "#10b981",
+          600: "#059669",
+          700: "#047857",
+        },
       },
       fontFamily: {
         sans: ["Inter", "system-ui", "sans-serif"],
       },
-      spacing: {
-        '18': '4.5rem',
-        '88': '22rem',
-        '128': '32rem',
+      boxShadow: {
+        'soft': '0 4px 20px rgba(10, 30, 63, 0.08)',
+        'medium': '0 8px 30px rgba(10, 30, 63, 0.12)',
+        'large': '0 20px 50px rgba(10, 30, 63, 0.15)',
       },
     },
   },
