@@ -18,7 +18,7 @@
 
 "use client";
 
-import { ShieldCheck, Mail, ArrowRight } from "lucide-react";
+import { ShieldCheck, ArrowRight } from "lucide-react";
 
 export default function ComingSoon() {
   return (
@@ -73,19 +73,6 @@ export default function ComingSoon() {
             Soyez les premiers informés du lancement.
           </p>
         </div>
-
-        {/* Preuves sociales */}
-        <div className="flex flex-wrap justify-center gap-8 text-sm text-slate-400">
-          <div className="flex items-center gap-2">
-            <ShieldCheck className="w-5 h-5 text-teal-400" />
-            <span>100% titres vérifiés</span>
-          </div>
-          <div className="flex items-center gap-2">
-            <Mail className="w-5 h-5 text-teal-400" />
-            <span>La transparence au rendez-vous</span>
-          </div>
-        </div>
-
         {/* Footer */}
         <div className="mt-20 pt-8 border-t border-white/10 text-sm text-slate-500">
           © 2026 Abris Immo. Tous droits réservés.
