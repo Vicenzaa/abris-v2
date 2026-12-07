@@ -5,10 +5,11 @@
 // import FinalCTA from "@/components/sections/FinalCTA";
 
 // export default function Home() {
-//   return (
+//   return (oui 
 //     <main className="bg-white">
 //       <Hero />
 //       <TrustStats />
+
 //       <FeaturedProjects />
 //       <ProcessSteps />
 //       <FinalCTA />
@@ -36,8 +37,8 @@ export default function ComingSoon() {
 
         {/* Titre */}
         <h1 className="text-5xl md:text-7xl font-bold tracking-tight leading-[1.1] mb-6">
-          Plus qu&apos;un espace,{" "}
-          <span className="text-teal-400">un héritage à bâtir.</span>
+         Quand c&apos;est commode,{" "}
+          <span className="text-teal-400">On s&apos;y accomode.</span>
         </h1>
 
         {/* Sous-titre */}

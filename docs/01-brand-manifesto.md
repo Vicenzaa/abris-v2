@@ -16,7 +16,7 @@ D'ici 2030, nous voulons avoir :
 
 - Éliminé la peur de l'arnaque foncière pour 10 000+ familles sénégalaises
 - Créé un modèle reproductible de confiance immobilière basé sur la data
-- Prouvé que l'immobilier peut être un vecteur de paix sociale, pas de conflit
+- Prouvé qu e l'immobilier peut être un vecteur de paix sociale, pas de conflit
 
 ---
 
@@ -114,7 +114,7 @@ Nous avons conçu **Abris Immo** comme une réponse systémique à ce problème 
 
 ### Notre Promesse
 
-**"Plus qu'un espace, un héritage à bâtir."**
+**""**
 
 Nous ne vendons pas des mètres carrés. Nous aidons les Sénégalais à devenir les gardiens d'un lieu de vie, en toute sérénité.
 
@@ -176,8 +176,6 @@ Traiter chaque client comme le gardien d'un héritage, pas comme un numéro de d
 La confiance se construit par la transparence, la rigueur et l'humanité.
 
 **Notre promesse**
-
-Plus qu'un espace, un héritage à bâtir.
 
 ---
 
